@@ -1,0 +1,20 @@
+101|Rice|60.0|10
+102|Sugar|45.0|15
+103|Wheat Flour|40.0|20
+104|Milk|30.0|25
+105|Cooking Oil|150.0|10
+106|Salt|20.0|30
+107|Tea Powder|120.0|8
+108|Coffee|180.0|5
+109|Biscuits|25.0|20
+110|Bread|35.0|12
+111|Potato|30.0|25
+112|Onion|40.0|20
+113|Tomato|35.0|15
+114|Apple|120.0|10
+115|Banana|50.0|20
+116|Soap|35.0|15
+117|Shampoo|90.0|8
+118|Toothpaste|60.0|10
+119|Detergent|110.0|7
+120|Butter|55.0|10
