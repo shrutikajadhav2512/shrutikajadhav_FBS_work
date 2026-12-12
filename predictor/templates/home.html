@@ -1,0 +1,16 @@
+<h1>Student Pass/Fail Prediction</h1>
+<form method="POST">
+  {% csrf_token %}
+  Gender: <select name="gender"><option>Female</option><option>Male</option></select><br><br>
+  Study Hours: <input type="number" name="study_hours" required><br><br>
+  Attendance %: <input type="number" name="attendance" required><br><br>
+  Sleep Hours: <input type="number" name="sleep_hours" required><br><br>
+  Previous Score: <input type="number" name="prev_score" required><br><br>
+  Assignments: <input type="number" name="assignments" required><br><br>
+  Extra Tuition: <select name="tuition"><option>No</option><option>Yes</option></select><br><br>
+  <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+  <h2>{{ result }}</h2>
+{% endif %}
