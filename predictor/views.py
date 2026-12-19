@@ -1,7 +1,12 @@
 import sys
+import numpy as np
 try:
-    import numpy._core.numeric as _num
-    sys.modules['numpy.core.numeric'] = _num
+    import numpy._core as _core
+    sys.modules['numpy.core'] = _core
+    sys.modules['numpy.core.numeric'] = _core.numeric
+    sys.modules['numpy.core.multiarray'] = _core.multiarray
+    sys.modules['numpy.core.umath'] = _core.umath
+    sys.modules['numpy.core._multiarray_umath'] = _core._multiarray_umath
 except Exception:
     pass
 import pickle
