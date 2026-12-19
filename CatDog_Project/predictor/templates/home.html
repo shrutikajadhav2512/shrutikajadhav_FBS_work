@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cat Dog Prediction</title>
+</head>
+<body>
+    <h1>Cat or Dog?</h1>
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <input type="file" name="image" required>
+        <button type="submit">Predict</button>
+    </form>
+
+    {% if result %}
+        <h2>Result: {{ result }}</h2>
+        {% if confidence %}
+            <p>Confidence: {{ confidence }}%</p>
+        {% endif %}
+    {% endif %}
+</body>
+</html>
