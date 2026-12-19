@@ -1,3 +1,9 @@
+import sys
+try:
+    import numpy._core.numeric as _num
+    sys.modules['numpy.core.numeric'] = _num
+except Exception:
+    pass
 import pickle
 import os
 from django.shortcuts import render
